@@ -13,11 +13,14 @@ Decidido:
 
 ## Conjunto base (propuesta)
 
-Las tres que maduran: **juguete de cuerda** (atacante frágil), **piezas de construcción** (muro) y **soldadito** (equilibrada). Pilas y cebo entrarían en la siguiente tanda.
+Las tres que maduran: **juguete de cuerda** (atacante frágil), **piezas de construcción** (muro) y **soldadito** (equilibrada), más **la torre única del jefe base** (decidido). El cebo entraría en la siguiente tanda.
 
-## Torres únicas de jefe (propuesta del usuario, sin decidir)
+## Torres únicas de jefe
 
-- Cada jefe derrotado desbloquea una **torre única** que funciona con **la pila específica de ese jefe**. Ver [enemigos.md](enemigos.md).
+Decidido:
+
+- Cada jefe derrotado desbloquea **para siempre** una **torre única** que funciona con **la pila específica de ese jefe**. Unas seis en total, una por tipo de pila. Ver [enemigos.md](enemigos.md).
+- **El conjunto base incluye una torre única**: la del jefe base.
 
 ## Plantilla de ficha
 

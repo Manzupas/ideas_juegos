@@ -13,17 +13,21 @@ Decidido:
 - **Conjunto base: 3 enemigos y 1 jefe.** Es lo primero que se define e implementa.
 - **Juego completo: unos 20 enemigos** (número aproximado), más variados. Se irán definiendo según lo que pida el juego.
 
-## Conjunto base (propuesta)
+## Conjunto base (propuesta; el jefe a pilas está decidido)
 
 - **Básico**: vida y velocidad normales; la referencia para equilibrar.
 - **Ladrón rápido**: poca vida, va directo a las chuches y huye deprisa. Pone a prueba el robo y la recuperación.
 - **Golpeador**: lento y resistente, pega fuerte a las defensas. Pone a prueba la fragilidad de los de cuerda y el muro.
 - **Jefe**: grande y lento, roba muchas chuches de golpe y pega fuerte. **Va a pilas** (ver abajo).
 
-## Jefes a pilas (propuesta del usuario, sin decidir)
+## Jefes a pilas
 
-- **Los jefes van a pilas**, y hay **distintos tipos de pila** (cada jefe usa una).
-- **Derrotar a un jefe desbloquea una torre única** que funciona con la pila específica de ese jefe.
+Decidido:
+
+- **Los jefes van a pilas**, y hay **distintos tipos de pila**: los de pilas reales (AAA, AA, C, D, 9 V y de botón), unos **seis tipos**. Cada jefe usa uno, así que hay **unos seis jefes**.
+- **Derrotar a un jefe desbloquea para siempre una torre única** que funciona con la pila de ese jefe.
+- **Cada enemigo a pilas suelta su tipo de pila**, según su tamaño (los pequeños, AAA o de botón; los grandes, C o D). El jefe solo desbloquea la torre: su pila hay que conseguirla en las partidas, cazando a esos enemigos.
+- **El jefe del conjunto base ya va a pilas** y desbloquea su torre única.
 
 ## Plantilla de ficha
 
