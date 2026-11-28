@@ -28,7 +28,7 @@ Por decidir:
 
 - Papeles (propuesta): el **soldado de plástico** es el enemigo básico; el **soldado con escudo** es muy resistente de frente (las flechas le hacen poco) y hay que pararlo cuerpo a cuerpo o atraparlo; el **blandiblú** se divide al golpearlo.
 - Idea de diseño (propuesta): cada defensa del prototipo es la mejor contra un enemigo: arquero contra soldado, caballero contra soldado con escudo, momia contra blandiblú (lo atrapa sin golpearlo, así no se divide).
-- Qué tipo de pila usa el jefe.
+- Qué tipo de pila usa el jefe (propuesta: AA, las más comunes, y dejar C y D para jefes más grandes).
 
 ## Jefes a pilas
 

@@ -18,14 +18,14 @@ Decidido:
 - **Caballero con rangos** (castillo): sube de rango por cada oleada que sobrevive y lo pierde si lo destruyen. Sustituye a los soldaditos, que ahora son del bando militar.
 - **Arquero** (castillo).
 - **Momia** (monstruo, familia compartida).
-- **La torre única del jefe** (decidido antes; falta elegir cuál).
+- **Torre única: una linterna**, a pilas (las del jefe). Ilumina una zona y ralentiza o deslumbra a los enemigos que pasan por ella. Es una defensa de apoyo.
 - Sustituye a la propuesta anterior (juguete de cuerda, piezas de construcción y soldadito). Los de cuerda y las piezas de construcción quedan para después del prototipo; el cebo, también.
 
 Por decidir:
 
 - Papeles (propuesta): **caballero**, cuerpo a cuerpo y aguanta golpes; **arquero**, disparo de lejos y frágil; **momia**, atrapa o ralentiza con sus vendas.
 - Si el arquero y la momia maduran, y cómo (propuesta: el arquero gana alcance o flechas por oleada aguantada).
-- Cuál es la torre única. Descartado: el dragón a pilas (demasiado para el prototipo).
+- Si la linterna ralentiza, deslumbra (los enemigos dejan de atacar) o ambas cosas. Descartados para la torre única: dragón a pilas (demasiado), ballesta motorizada y caballo mecánico.
 
 ## Torres únicas de jefe
 
