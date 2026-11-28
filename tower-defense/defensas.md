@@ -4,6 +4,13 @@ Bloque 2, junto con [enemigos.md](enemigos.md). Ver el índice en [diseno.md](di
 
 Los defensores son **juguetes** de un niño; los enemigos, juguetes de otro (ver [ambientacion.md](ambientacion.md)).
 
+## Cuántas
+
+Decidido:
+
+- **Conjunto base: 3 defensas.** Es lo primero que se define e implementa.
+- **Juego completo: unas 10 defensas** (número aproximado), más variadas. Se irán definiendo según lo que pida el juego.
+
 ## Plantilla de ficha
 
 Cada defensa tiene esta ficha. Los números son **valores iniciales**.
@@ -44,5 +51,5 @@ Cada defensa tiene esta ficha. Los números son **valores iniciales**.
 
 - Fichas completas de los tres tipos.
 - Si hay más defensas además de estas tres (por ejemplo, una que genere el recurso, o defensas de un solo uso).
-- Cuántas defensas tiene el juego en total.
+- Cuáles son las 3 defensas del conjunto base.
 - Cuánta pila gasta cada juguete a pilas y cómo se recarga uno parado.

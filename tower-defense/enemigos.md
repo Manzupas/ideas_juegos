@@ -6,6 +6,13 @@ Decidido:
 
 - **Los enemigos son los juguetes de otro niño** (sustituyen a los bichos de la idea inicial); ver [ambientacion.md](ambientacion.md).
 
+## Cuántos
+
+Decidido:
+
+- **Conjunto base: 3 enemigos y 1 jefe.** Es lo primero que se define e implementa.
+- **Juego completo: unos 20 enemigos** (número aproximado), más variados. Se irán definiendo según lo que pida el juego.
+
 ## Plantilla de ficha
 
 Cada juguete enemigo tiene esta ficha. Los números son **valores iniciales**.
@@ -23,7 +30,7 @@ Cada juguete enemigo tiene esta ficha. Los números son **valores iniciales**.
 
 ## Por decidir
 
-- Qué juguetes enemigos hay y cuántos.
+- Cuáles son los 3 enemigos y el jefe del conjunto base.
 - Si hay enemigos especiales (voladores, que saltan defensas, que cambian de carril, jefes…).
 - Cómo afecta el cebo a cada enemigo.
 - Cuántas chuches coge cada uno.
