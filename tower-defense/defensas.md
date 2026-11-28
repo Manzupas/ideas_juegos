@@ -11,6 +11,14 @@ Decidido:
 - **Conjunto base: 3 defensas.** Es lo primero que se define e implementa.
 - **Juego completo: unas 10 defensas** (número aproximado), más variadas. Se irán definiendo según lo que pida el juego.
 
+## Conjunto base (propuesta)
+
+Las tres que maduran: **juguete de cuerda** (atacante frágil), **piezas de construcción** (muro) y **soldadito** (equilibrada). Pilas y cebo entrarían en la siguiente tanda.
+
+## Torres únicas de jefe (propuesta del usuario, sin decidir)
+
+- Cada jefe derrotado desbloquea una **torre única** que funciona con **la pila específica de ese jefe**. Ver [enemigos.md](enemigos.md).
+
 ## Plantilla de ficha
 
 Cada defensa tiene esta ficha. Los números son **valores iniciales**.

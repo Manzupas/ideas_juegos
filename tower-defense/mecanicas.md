@@ -47,6 +47,7 @@ Decidido:
   - **Consumo**: los juguetes a pilas son potentes, pero gastan pila mientras funcionan; si se quedan sin pila, se paran. Contrastan con los de cuerda, que no gastan nada.
   - **Las usan los dos bandos**: hay juguetes a pilas entre los defensores y entre los enemigos.
   - **No gotean**: solo las sueltan algunos enemigos concretos (encaja con juguetes enemigos a pilas).
+  - Propuesta (sin decidir): **varios tipos de pila**, ligados a los jefes y a sus torres únicas (ver [enemigos.md](enemigos.md)).
   - Descartadas por ahora: pila como potenciador temporal y pila como coste de construcción.
 
 - **Canicas** como recurso principal: ruedan desde un bote volcado (goteo) y los enemigos las sueltan al derrotarlos (botín). Se eligieron frente a migas, pilas y botones.

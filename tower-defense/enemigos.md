@@ -13,6 +13,18 @@ Decidido:
 - **Conjunto base: 3 enemigos y 1 jefe.** Es lo primero que se define e implementa.
 - **Juego completo: unos 20 enemigos** (número aproximado), más variados. Se irán definiendo según lo que pida el juego.
 
+## Conjunto base (propuesta)
+
+- **Básico**: vida y velocidad normales; la referencia para equilibrar.
+- **Ladrón rápido**: poca vida, va directo a las chuches y huye deprisa. Pone a prueba el robo y la recuperación.
+- **Golpeador**: lento y resistente, pega fuerte a las defensas. Pone a prueba la fragilidad de los de cuerda y el muro.
+- **Jefe**: grande y lento, roba muchas chuches de golpe y pega fuerte. **Va a pilas** (ver abajo).
+
+## Jefes a pilas (propuesta del usuario, sin decidir)
+
+- **Los jefes van a pilas**, y hay **distintos tipos de pila** (cada jefe usa una).
+- **Derrotar a un jefe desbloquea una torre única** que funciona con la pila específica de ese jefe.
+
 ## Plantilla de ficha
 
 Cada juguete enemigo tiene esta ficha. Los números son **valores iniciales**.
