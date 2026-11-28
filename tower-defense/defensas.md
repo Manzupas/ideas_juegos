@@ -76,3 +76,31 @@ Cada defensa tiene esta ficha. Los números son **valores iniciales**.
 - Si hay más defensas además de estas tres (por ejemplo, una que genere el recurso, o defensas de un solo uso).
 - Cuáles son las 3 defensas del conjunto base.
 - Cuánta pila gasta cada juguete a pilas y cómo se recarga uno parado.
+
+## Fichas del prototipo (propuesta de valores iniciales)
+
+| | Caballero | Arquero | Momia | Linterna |
+|---|---|---|---|---|
+| Bando | Castillo | Castillo | Monstruo | Castillo (torre única) |
+| Dónde | En el camino | Fuera | Fuera | Fuera |
+| Coste | 2 | 1 | 3 | 2 (+ pilas) |
+| Vida | 30 | 6 | 10 | 8 |
+| Daño | 3 | 2 | 1 por segundo mientras atrapa | — |
+| Alcance | 1 (cuerpo a cuerpo) | 3 | 2 | 3 casillas en línea |
+| Cadencia | 1 | 1 | Atrapa 2 s, cada 4 s | Continua |
+| Efecto | Bloquea el paso | — | Atrapa a un enemigo; su daño no cuenta como golpe (no divide al blandiblú) | Los iluminados reciben **+50 % de daño** |
+| Consumo | — | — | — | 1 pila AA cada 20 s encendida; sin pila se apaga |
+| Disponible | Desde el principio | Desde el principio | Desde el principio | Al derrotar al jefe |
+
+La vida del arquero, la momia y la linterna solo importa si el camino se cierra del todo.
+
+### Rangos del caballero (propuesta)
+
+| Rango | Oleadas aguantadas | Vida y daño |
+|---|---|---|
+| Paje | 0 | Base |
+| Escudero | 1 | +25 % |
+| Caballero | 2 | +50 % |
+| Campeón | 4 | +100 % |
+
+Si lo destruyen, se pierde: el siguiente que se coloque empieza de paje.

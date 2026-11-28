@@ -65,3 +65,16 @@ Cada juguete enemigo tiene esta ficha. Los números son **valores iniciales**.
 - Cuánto más dañan con el camino cerrado y a qué atacan primero.
 - Si algún enemigo especial puede modificar el recorrido (propuesta).
 - Qué enemigos sueltan pilas y cuánto botín de canicas da cada uno.
+
+## Fichas del prototipo (propuesta de valores iniciales)
+
+| | Soldado de plástico | Soldado con escudo | Blandiblú | Tanque pequeño (jefe) |
+|---|---|---|---|---|
+| Bando | Militar | Militar | Monstruo | Militar |
+| Vida | 10 | 30 | 16 (grande) | 150 |
+| Velocidad | 0,5 | 0,35 | 0,4 | 0,25 |
+| Daño a defensas | 2 | 3 | 1 | 10 |
+| Cadencia | 1 | 1 | 1 | 0,5 |
+| Chuches que roba | 1 | 1 | 1 por trozo | 5 |
+| Botín | 1 canica, 1 de cada 4 veces | 1 canica | 1 canica (solo el grande) | 5 canicas y 3 pilas AA |
+| Especial | — | De frente, el daño a distancia se reduce al 25 %; cuerpo a cuerpo, normal | Cada golpe lo divide en dos trozos con la vida repartida; tres tamaños (grande, mediano, pequeño) | Aparece dos veces en el nivel |

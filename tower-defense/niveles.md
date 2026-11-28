@@ -30,3 +30,10 @@ Decidido:
 - Cuánto da el goteo de canicas y con cuántas se empieza (valores iniciales).
 - Modos de juego además del principal (procedural, sin fin, retos…).
 - Si se guarda el progreso y qué se guarda.
+
+## Economía del nivel del prototipo (propuesta de valores iniciales)
+
+- **Chuches al empezar**: 20.
+- **Canicas al empezar**: 4.
+- **Goteo**: 1 canica cada 10 s, solo durante las oleadas.
+- **Retirar una defensa**: devuelve la mitad del coste redondeando hacia abajo (el arquero no devuelve nada).

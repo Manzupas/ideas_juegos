@@ -25,13 +25,13 @@ Se decide en el prototipo:
 Decidido:
 
 - **Los enemigos solo atacan a lo que les corta el paso.** Algunas defensas (como el caballero) se colocan **en el camino** y lo bloquean: los enemigos tienen que pelear con ellas para pasar. Las que están **fuera del camino** (como el arquero, la momia o la linterna) están a salvo.
+- **Un enemigo bloqueado se queda parado peleando** hasta destruir la defensa que le corta el paso; no la rodea.
 - Si el camino se cierra del todo, atacan a todo con fuerza (ver «Cambios de recorrido»).
 - Se descartaron: que ataquen siempre a lo que tengan al lado y que solo ataquen cuando estén encerrados.
 
 Por decidir:
 
 - Qué defensas se pueden colocar en el camino y cuáles fuera (en el prototipo: caballero en el camino; arquero, momia y linterna fuera).
-- Si un enemigo que pelea con una defensa se queda parado hasta destruirla o puede rodearla.
 
 ### Cambios de recorrido
 
@@ -69,6 +69,16 @@ Pasa al bloque 2 (valores iniciales):
 
 - Cuánto da el goteo, cuánto el botín de cada enemigo y con cuánto se empieza (valores iniciales).
 - Pilas: cuánta gasta cada juguete, cómo se recarga un juguete parado y qué enemigos las sueltan.
+
+### Unidades
+
+Decidido:
+
+- **Vida y daño**: en puntos. Referencia: el soldado de plástico tiene 10 de vida.
+- **Velocidad**: en casillas por segundo. Referencia: el soldado de plástico va a 0,5.
+- **Alcance**: en casillas.
+- **Cadencia**: en ataques por segundo.
+- **Costes**: en canicas; **lo más barato cuesta 1**.
 
 ### Ciclo de juego
 
