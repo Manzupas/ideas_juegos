@@ -22,9 +22,16 @@ Se decide en el prototipo:
 
 ### Ataque de los enemigos
 
-Por decidir (pregunta clave, abierta por el usuario):
+Decidido:
 
-- **Si los enemigos atacan a las defensas siempre o solo cuando están encerrados.** Si solo atacan encerrados, cambian varias ideas que dan por hecho que los enemigos golpean: el caballero que pierde el rango si lo destruyen, los de cuerda que pierden la cuerda si los golpean, la maduración «sin recibir daño», el soldado con escudo al que hay que parar cuerpo a cuerpo y el papel de muro.
+- **Los enemigos solo atacan a lo que les corta el paso.** Algunas defensas (como el caballero) se colocan **en el camino** y lo bloquean: los enemigos tienen que pelear con ellas para pasar. Las que están **fuera del camino** (como el arquero, la momia o la linterna) están a salvo.
+- Si el camino se cierra del todo, atacan a todo con fuerza (ver «Cambios de recorrido»).
+- Se descartaron: que ataquen siempre a lo que tengan al lado y que solo ataquen cuando estén encerrados.
+
+Por decidir:
+
+- Qué defensas se pueden colocar en el camino y cuáles fuera (en el prototipo: caballero en el camino; arquero, momia y linterna fuera).
+- Si un enemigo que pelea con una defensa se queda parado hasta destruirla o puede rodearla.
 
 ### Cambios de recorrido
 
