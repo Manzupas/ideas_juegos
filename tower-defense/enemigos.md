@@ -28,6 +28,8 @@ Decidido:
 - **Derrotar a un jefe desbloquea para siempre una torre única** que funciona con la pila de ese jefe.
 - **Cada enemigo a pilas suelta su tipo de pila**, según su tamaño (los pequeños, AAA o de botón; los grandes, C o D). El jefe solo desbloquea la torre: su pila hay que conseguirla en las partidas, cazando a esos enemigos.
 - **El jefe del conjunto base ya va a pilas** y desbloquea su torre única.
+- **El prototipo tiene dos jefes** en su único nivel (ver [niveles.md](niveles.md)).
+- Por decidir: de dónde salen en el prototipo las pilas para la torre única (propuesta: que el golpeador vaya a pilas y suelte el tipo del jefe).
 
 ## Plantilla de ficha
 

@@ -12,6 +12,17 @@ Propuesta:
 
 - Un **modo de juego con mapas procedurales**, aparte de los niveles.
 
+## Prototipo
+
+Decidido:
+
+- **El prototipo tiene un solo nivel, con dos jefes.**
+
+Por decidir:
+
+- Si el primer jefe aparece a mitad del nivel y su torre única se puede usar en lo que queda de nivel, hasta el segundo jefe.
+- Si los dos jefes son distintos (con distinto tipo de pila) o el mismo.
+
 ## Por decidir
 
 - Estructura: cuántos niveles, si hay mundos o zonas.
