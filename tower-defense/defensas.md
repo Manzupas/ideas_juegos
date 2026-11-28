@@ -45,3 +45,4 @@ Cada defensa tiene esta ficha. Los números son **valores iniciales**.
 - Fichas completas de los tres tipos.
 - Si hay más defensas además de estas tres (por ejemplo, una que genere el recurso, o defensas de un solo uso).
 - Cuántas defensas tiene el juego en total.
+- Cuánta pila gasta cada juguete a pilas y cómo se recarga uno parado.

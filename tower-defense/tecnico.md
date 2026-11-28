@@ -11,6 +11,6 @@ Decidido:
 
 - Versión de Godot y lenguaje (GDScript o C#).
 - Resolución base y cómo se escala.
-- Plataformas de exportación: PC, web o móvil.
+- Plataformas: **tiene que poder jugarse en teléfono móvil** y también en PC o consola (decidido). Falta concretar cuáles (Windows, Linux, Mac, web, Android, iOS, consolas). Nota: Godot no exporta a consolas por sí mismo; hace falta un servicio de terceros.
 - Estructura de escenas.
 - Cómo se guardan los datos de defensas, enemigos y oleadas (recursos de Godot, JSON…).

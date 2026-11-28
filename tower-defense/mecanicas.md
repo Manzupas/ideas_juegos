@@ -2,7 +2,7 @@
 
 Bloques 1 (núcleo) y 3 (riesgo y recompensa). Ver el índice en [diseno.md](diseno.md).
 
-## Bloque 1: núcleo
+## Bloque 1: núcleo (cerrado)
 
 ### Tablero
 
@@ -16,9 +16,9 @@ Decidido:
 - **Casillas especiales**: hay casillas donde no se puede construir y obstáculos fijos. Algunos obstáculos se pueden destruir; **solo los destruyen los enemigos**.
 - **La cuadrícula tiene el mismo tamaño en todo el juego**: cada nivel usa todas sus casillas o solo una parte. Así el arte y la interfaz no cambian entre niveles.
 
-Por decidir:
+Se decide en el prototipo:
 
-- Tamaño de la cuadrícula (filas y columnas).
+- **Tamaño de la cuadrícula** (filas y columnas). Se probarán varias opciones hasta dar con una que funcione a la vez en teléfono y en PC o consola. Candidatas: 8×14 (propuesta inicial), 7×12 y 6×10. En un teléfono apaisado caben pocas filas de casillas que se puedan tocar con el dedo, así que el móvil es lo que más limita.
 
 ### Cambios de recorrido
 
@@ -28,11 +28,11 @@ Decidido:
 - **El jugador cambia el recorrido con las piezas de construcción**, colocándolas para bloquear el paso. Es un segundo uso de esa defensa que aparece cuando se desbloquea la mecánica.
 - **Se puede cerrar el camino del todo**, pero entonces los enemigos **empiezan a dañar mucho** tanto a las torres como a los obstáculos. (Sustituye a la propuesta anterior de dejar siempre una salida.)
 
-Por decidir:
+Pasa a otros bloques:
 
-- Cómo cambia exactamente el recorrido en los niveles en que lo cambia el propio nivel.
-- Cuánto más dañan los enemigos con el camino cerrado y a qué atacan primero.
-- Si algún enemigo especial también puede modificar el recorrido (propuesta, sin decidir).
+- Cómo cambia exactamente el recorrido en cada nivel que lo cambia: se define al diseñar ese nivel ([niveles.md](niveles.md)).
+- Cuánto más dañan los enemigos con el camino cerrado y a qué atacan primero: bloque 2 ([enemigos.md](enemigos.md)).
+- Si algún enemigo especial también puede modificar el recorrido: bloque 2 ([enemigos.md](enemigos.md)).
 
 ### Recursos
 
@@ -49,13 +49,10 @@ Decidido:
   - **No gotean**: solo las sueltan algunos enemigos concretos (encaja con juguetes enemigos a pilas).
   - Descartadas por ahora: pila como potenciador temporal y pila como coste de construcción.
 
-Propuesta (al usuario le parece bien, sin cerrar):
-
 - **Canicas** como recurso principal: ruedan desde un bote volcado (goteo) y los enemigos las sueltan al derrotarlos (botín). Se eligieron frente a migas, pilas y botones.
 
-Por decidir:
+Pasa al bloque 2 (valores iniciales):
 
-- Confirmar las canicas.
 - Cuánto da el goteo, cuánto el botín de cada enemigo y con cuánto se empieza (valores iniciales).
 - Pilas: cuánta gasta cada juguete, cómo se recarga un juguete parado y qué enemigos las sueltan.
 
@@ -67,9 +64,9 @@ Decidido:
 - **Las oleadas se llaman a mano**: la siguiente oleada no empieza hasta que el jugador la lanza.
 - **El goteo de recurso solo corre durante las oleadas**: esperar sin lanzar la siguiente oleada no da recurso.
 
-Por decidir:
+Para más adelante:
 
-- Un **modo automático** de oleadas, para más adelante.
+- Un **modo automático** de oleadas.
 
 ### Victoria y derrota
 
@@ -83,9 +80,9 @@ Decidido:
 - **El que roba huye por donde vino**, pasando otra vez entre las defensas; si llega a la entrada, esas chuches se pierden.
 - **No hay estrellas** (demasiado de juego de móvil). De momento **se guardan los resultados** de cada nivel: las **chuches que quedan** y las **oleadas superadas**.
 
-Por decidir:
+Pasa al bloque 2:
 
-- Cuántas chuches coge cada enemigo (bloque 2).
+- Cuántas chuches coge cada enemigo.
 
 ## Bloque 3: riesgo y recompensa
 

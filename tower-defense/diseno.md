@@ -17,7 +17,7 @@ La implementación se hará en el PC, así que antes hay que definirlo **todo**.
 
 | # | Bloque | Archivo | Estado |
 |---|--------|---------|--------|
-| 1 | Núcleo: recurso, tablero, victoria y derrota | [mecanicas.md](mecanicas.md) | abierto |
+| 1 | Núcleo: recurso, tablero, victoria y derrota | [mecanicas.md](mecanicas.md) | **cerrado** (tamaño de cuadrícula, en prototipo) |
 | 2 | Defensas y enemigos (se equilibran juntos) | [defensas.md](defensas.md), [enemigos.md](enemigos.md) | abierto |
 | 3 | Riesgo y recompensa: cebo y maduración | [mecanicas.md](mecanicas.md) | abierto |
 | 4 | Niveles y oleadas | [niveles.md](niveles.md) | abierto |

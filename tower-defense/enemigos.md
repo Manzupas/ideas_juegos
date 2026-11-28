@@ -26,3 +26,7 @@ Cada juguete enemigo tiene esta ficha. Los números son **valores iniciales**.
 - Qué juguetes enemigos hay y cuántos.
 - Si hay enemigos especiales (voladores, que saltan defensas, que cambian de carril, jefes…).
 - Cómo afecta el cebo a cada enemigo.
+- Cuántas chuches coge cada uno.
+- Cuánto más dañan con el camino cerrado y a qué atacan primero.
+- Si algún enemigo especial puede modificar el recorrido (propuesta).
+- Qué enemigos sueltan pilas y cuánto botín de canicas da cada uno.
