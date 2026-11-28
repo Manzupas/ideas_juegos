@@ -86,3 +86,45 @@ Están agrupados por **cómo funcionan**, que es lo que conecta con las mecánic
 - Stuff, «10 best 1980s toys».
 - Raco (revista Catalonia) y la Asociación de Coleccionistas de Trenes, sobre Payá e Ibi.
 - noticias.coches.com, sobre coches de juguete de los 70 y 80.
+
+## Candidatos por bando (propuesta, sin decidir)
+
+Lista para elegir los juguetes del prototipo y del juego completo. Cada juguete lleva su posible papel.
+
+### Castillo (jugador)
+
+- **Piezas de castillo**: muro; maduran añadiendo bloques hasta ser torre o castillo; bloquean caminos.
+- **Caballero de hojalata a cuerda**: atacante frágil que acumula cuerda.
+- **Caballero con rangos** (paje → escudero → caballero → campeón): equilibrado; sustituye a los soldaditos, que ahora son del rival.
+- **Catapulta**: ataque en área de lejos.
+- **Arquero o ballesta**: disparo largo en línea.
+- **Puente levadizo**: bloquea o abre el paso cuando se quiere.
+- **Caballero tentetieso**: muro que se tambalea pero no cae.
+- **Heraldo con trompeta**: mejora a las defensas cercanas.
+- **Bufón o caja sorpresa**: candidato a ser el **cebo**.
+- **Mago**: ralentiza o congela.
+
+### Militar (rival)
+
+- **Soldadito de plástico**: enemigo básico.
+- **Jeep teledirigido**: rápido, a pilas; buen **ladrón**.
+- **Zapador**: rompe obstáculos y defensas.
+- **Paracaidista**: cae en cualquier punto del tablero.
+- **Helicóptero**: volador; pasa por encima de muros.
+- **Artillero o mortero**: ataca a las torres desde lejos.
+- **Camión de transporte**: suelta soldaditos al destruirlo.
+- **Médico**: cura a los cercanos.
+- **Robot o tanque programable**: sigue una ruta fija, a pilas.
+- **Tanque motorizado grande**: candidato a **jefe a pilas D**.
+
+### Monstruos (compartidos)
+
+- **Dragón**: encaja con el castillo; candidato a **torre única a pilas**.
+- **Monstruo de Frankenstein a pilas** (9 V): encaja con el militar; resistente.
+- **Vampiro**: se convierte en murciélago y vuela; roba chuches.
+- **Momia**: sus vendas atrapan o ralentizan.
+- **Fantasma**: atraviesa obstáculos.
+- **Esqueleto**: se recompone una vez tras caer.
+- **Hombre lobo**: rápido y agresivo.
+- **Blandiblú (slime)**: se divide al golpearlo.
+- **Monstruitos de goma**: enjambre de enemigos pequeños.
