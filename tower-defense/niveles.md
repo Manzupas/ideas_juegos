@@ -37,3 +37,29 @@ Decidido:
 - **Canicas al empezar**: 4.
 - **Goteo**: 1 canica cada 10 s, solo durante las oleadas.
 - **Retirar una defensa**: devuelve la mitad del coste redondeando hacia abajo (el arquero no devuelve nada).
+
+## Nivel del prototipo (propuesta)
+
+### Recorrido
+
+- **Recorrido fijo** (es el primer nivel; los cambios de recorrido llegan más tarde).
+- **Tres carriles rectos** separados por **filas construibles**: de arriba abajo, fila construible, carril, fila construible, carril, fila construible, carril, fila construible (7 filas). Los enemigos entran por la derecha y las chuches están a la izquierda.
+- El caballero se coloca **en un carril**; el arquero, la momia y la linterna, **en las filas construibles**. Con alcance 3, un arquero llega a los dos carriles que tiene al lado.
+
+### Oleadas
+
+Los enemigos salen de uno en uno cada 2 s, repartidos entre los tres carriles.
+
+| Oleada | Enemigos |
+|---|---|
+| 1 | 6 soldados |
+| 2 | 10 soldados |
+| 3 | 8 soldados, 2 con escudo |
+| 4 | 6 soldados, 2 con escudo y **el jefe** |
+| 5 | 10 soldados, 2 blandiblús |
+| 6 | 8 soldados, 4 con escudo, 2 blandiblús |
+| 7 | 12 soldados, 3 con escudo, 3 blandiblús |
+| 8 | 10 soldados, 4 con escudo, 2 blandiblús y **el jefe** |
+
+- Al derrotar al jefe de la oleada 4 se desbloquea la **linterna** y se consiguen sus primeras pilas.
+- Por decidir: si la linterna se enciende y apaga a mano para ahorrar pila (propuesta: sí).
