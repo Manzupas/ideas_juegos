@@ -22,7 +22,7 @@ La implementación se hará en el PC, así que antes hay que definirlo **todo**.
 | 3 | Riesgo y recompensa: cebo y maduración | [mecanicas.md](mecanicas.md) | **cerrado para el prototipo** (cebo y demás, fuera; solo madura el caballero) |
 | 4 | Niveles y oleadas | [niveles.md](niveles.md) | **cerrado para el prototipo** (el resto del juego, abierto) |
 | 5 | Ambientación (puede adelantarse: casi no condiciona las reglas) | [ambientacion.md](ambientacion.md) | abierto |
-| 6 | Interfaz | [interfaz.md](interfaz.md) | abierto |
+| 6 | Interfaz | [interfaz.md](interfaz.md) | **cerrado para el prototipo** |
 | 6 | Técnico | [tecnico.md](tecnico.md) | **cerrado para el prototipo** |
 
 Material de apoyo: [juguetes.md](juguetes.md), catálogo de juguetes clásicos de los 70, 80 y 90 para elegir temáticas y juguetes.
