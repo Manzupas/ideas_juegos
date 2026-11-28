@@ -20,6 +20,12 @@ Se decide en el prototipo:
 
 - **Tamaño de la cuadrícula** (filas y columnas). Se probarán varias opciones hasta dar con una que funcione a la vez en teléfono y en PC o consola. Candidatas: 8×14 (propuesta inicial), 7×12 y 6×10. En un teléfono apaisado caben pocas filas de casillas que se puedan tocar con el dedo, así que el móvil es lo que más limita.
 
+### Ataque de los enemigos
+
+Por decidir (pregunta clave, abierta por el usuario):
+
+- **Si los enemigos atacan a las defensas siempre o solo cuando están encerrados.** Si solo atacan encerrados, cambian varias ideas que dan por hecho que los enemigos golpean: el caballero que pierde el rango si lo destruyen, los de cuerda que pierden la cuerda si los golpean, la maduración «sin recibir daño», el soldado con escudo al que hay que parar cuerpo a cuerpo y el papel de muro.
+
 ### Cambios de recorrido
 
 Decidido:
