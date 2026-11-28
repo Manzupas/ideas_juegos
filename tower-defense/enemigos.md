@@ -66,7 +66,7 @@ Cada juguete enemigo tiene esta ficha. Los números son **valores iniciales**.
 - Si algún enemigo especial puede modificar el recorrido (propuesta).
 - Qué enemigos sueltan pilas y cuánto botín de canicas da cada uno.
 
-## Fichas del prototipo (propuesta de valores iniciales)
+## Fichas del prototipo (valores iniciales aceptados)
 
 | | Soldado de plástico | Soldado con escudo | Blandiblú | Tanque pequeño (jefe) |
 |---|---|---|---|---|

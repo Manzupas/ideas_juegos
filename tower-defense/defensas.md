@@ -77,7 +77,7 @@ Cada defensa tiene esta ficha. Los números son **valores iniciales**.
 - Cuáles son las 3 defensas del conjunto base.
 - Cuánta pila gasta cada juguete a pilas y cómo se recarga uno parado.
 
-## Fichas del prototipo (propuesta de valores iniciales)
+## Fichas del prototipo (valores iniciales aceptados)
 
 | | Caballero | Arquero | Momia | Linterna |
 |---|---|---|---|---|
@@ -89,7 +89,7 @@ Cada defensa tiene esta ficha. Los números son **valores iniciales**.
 | Alcance | 1 (cuerpo a cuerpo) | 3 | 2 | 3 casillas en línea |
 | Cadencia | 1 | 1 | Atrapa 2 s, cada 4 s | Continua |
 | Efecto | Bloquea el paso | — | Atrapa a un enemigo; su daño no cuenta como golpe (no divide al blandiblú) | Los iluminados reciben **+50 % de daño** |
-| Consumo | — | — | — | 1 pila AA cada 20 s encendida; sin pila se apaga |
+| Consumo | — | — | — | 1 pila AA cada 20 s encendida; sin pila se apaga; se enciende y apaga a mano |
 | Disponible | Desde el principio | Desde el principio | Desde el principio | Al derrotar al jefe |
 
 La vida del arquero, la momia y la linterna solo importa si el camino se cierra del todo.

@@ -31,14 +31,14 @@ Decidido:
 - Modos de juego además del principal (procedural, sin fin, retos…).
 - Si se guarda el progreso y qué se guarda.
 
-## Economía del nivel del prototipo (propuesta de valores iniciales)
+## Economía del nivel del prototipo (valores iniciales aceptados)
 
 - **Chuches al empezar**: 20.
 - **Canicas al empezar**: 4.
 - **Goteo**: 1 canica cada 10 s, solo durante las oleadas.
 - **Retirar una defensa**: devuelve la mitad del coste redondeando hacia abajo (el arquero no devuelve nada).
 
-## Nivel del prototipo (propuesta)
+## Nivel del prototipo (decidido; los números son valores iniciales)
 
 ### Recorrido
 
@@ -62,4 +62,4 @@ Los enemigos salen de uno en uno cada 2 s, repartidos entre los tres carriles.
 | 8 | 10 soldados, 4 con escudo, 2 blandiblús y **el jefe** |
 
 - Al derrotar al jefe de la oleada 4 se desbloquea la **linterna** y se consiguen sus primeras pilas.
-- Por decidir: si la linterna se enciende y apaga a mano para ahorrar pila (propuesta: sí).
+- **La linterna se enciende y apaga a mano** (también en pausa) para ahorrar pila.
