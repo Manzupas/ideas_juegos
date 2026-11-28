@@ -10,10 +10,11 @@ Decidido:
 - Repo de desarrollo: `Manzupas/tower-defense` (privado).
 - **Plataformas objetivo: PC y Android.** En PC, específicamente **Steam Deck** y **Steam Machine** (SteamOS). Las consolas quedan fuera.
 - Consecuencias: hay que soportar **mando** (Steam Deck y Steam Machine) y **táctil** (Android), y pantallas de proporciones distintas (16:10 en Steam Deck, 16:9 en tele, más alargadas en móvil).
+- **Exportación**: Linux (SteamOS, para Steam Deck y Steam Machine), Android, Windows y web (para enseñar el prototipo en itch.io).
+- **Resolución base: 1280×720**, ampliando a lo ancho o a lo alto según la pantalla (modo de estiramiento `canvas_items` con aspecto `expand`). Las franjas extra de la Steam Deck (16:10) y del móvil se rellenan con fondo o HUD, sin deformar.
+- **Datos**: defensas, enemigos y oleadas se guardan como **Resources de Godot** (`.tres`), editables desde el inspector; los números se ajustan sin tocar código.
+- **Escenas**: una por juguete (defensa o enemigo), una por nivel con su cuadrícula, y una principal que carga el nivel y el HUD.
 
 ## Por decidir
 
-- Resolución base y cómo se escala.
-- Concretar si además se exporta a Windows (para Steam en general), web (itch.io) o iOS.
-- Estructura de escenas.
-- Cómo se guardan los datos de defensas, enemigos y oleadas (recursos de Godot, JSON…).
+- Nada para el prototipo. iOS queda fuera por ahora.
