@@ -66,11 +66,11 @@ Decidido:
 
 - **Se puede pausar en cualquier momento** para hacer gestiones (colocar, retirar, revisar).
 - **Las oleadas se llaman a mano**: la siguiente oleada no empieza hasta que el jugador la lanza.
+- **El goteo de recurso solo corre durante las oleadas**: esperar sin lanzar la siguiente oleada no da recurso.
 
 Por decidir:
 
 - Qué gestiones se pueden hacer con el juego en pausa (¿todas, o solo algunas?).
-- Si el goteo de recurso sigue mientras no hay oleada en marcha (si sigue, esperar sin lanzar oleadas daría recurso gratis).
 - Un **modo automático** de oleadas, para más adelante.
 
 ### Victoria y derrota
