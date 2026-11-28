@@ -2,7 +2,7 @@
 
 Bloque 2, junto con [enemigos.md](enemigos.md). Ver el índice en [diseno.md](diseno.md).
 
-Los defensores son **juguetes** de un niño; los enemigos, juguetes de otro (ver [ambientacion.md](ambientacion.md)).
+Los defensores son **juguetes de temática castillo** de un niño, más algunos **monstruos** (familia compartida con el rival); los enemigos, juguetes de otro (ver [ambientacion.md](ambientacion.md)).
 
 ## Cuántas
 

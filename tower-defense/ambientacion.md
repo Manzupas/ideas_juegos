@@ -8,6 +8,9 @@ Decidido:
 - **Lo que se defiende son chuches.**
 - Estética **sencilla**.
 
+- **Bando del jugador (defensor): castillo.**
+- **Bando rival (atacante): militar.**
+- **Monstruos compartidos**: los monstruos son una familia de juguetes que pueden tener los dos bandos (como las pilas), no un tercer bando.
 - **Temáticas fijas**: cada bando tiene una sola temática de juguetes durante todo el juego (no cambia por mundo). Se busca no complicarlo.
 - Descartado: un ejército enemigo distinto en cada mundo.
 - Descartado: dividir los bandos en juguetes clásicos contra modernos (a pilas), porque **los dos bandos usan pilas**.
@@ -15,7 +18,6 @@ Decidido:
 ## Por decidir
 
 - Título definitivo.
-- Qué dos temáticas son. **Preseleccionadas por el usuario: castillo, militar y monstruos** (salen del catálogo [juguetes.md](juguetes.md)); falta elegir dos y cuál es de cada bando.
 - Cómo encajan en la temática del jugador los juguetes de cuerda, las piezas de construcción y los soldaditos.
 - Cómo se distinguen a simple vista los dos bandos (estilo, color, forma de moverse).
 - Quiénes son los dos niños y dónde ocurre (el cuarto, la casa…).

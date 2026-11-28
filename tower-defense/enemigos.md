@@ -4,7 +4,7 @@ Bloque 2, junto con [defensas.md](defensas.md). Ver el índice en [diseno.md](di
 
 Decidido:
 
-- **Los enemigos son los juguetes de otro niño** (sustituyen a los bichos de la idea inicial); ver [ambientacion.md](ambientacion.md).
+- **Los enemigos son los juguetes de temática militar de otro niño**, más algunos **monstruos** (familia compartida con el jugador) (sustituyen a los bichos de la idea inicial); ver [ambientacion.md](ambientacion.md).
 
 ## Cuántos
 
