@@ -25,6 +25,8 @@ La implementación se hará en el PC, así que antes hay que definirlo **todo**.
 | 6 | Interfaz | [interfaz.md](interfaz.md) | abierto |
 | 6 | Técnico | [tecnico.md](tecnico.md) | abierto |
 
+Material de apoyo: [juguetes.md](juguetes.md), catálogo de juguetes clásicos de los 70, 80 y 90 para elegir temáticas y juguetes.
+
 Reglas:
 
 - Cada conversación trabaja un bloque. Se apunta en su archivo qué está **decidido** y qué es **propuesta**, y se hace commit y push.
