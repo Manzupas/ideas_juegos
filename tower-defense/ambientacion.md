@@ -7,6 +7,9 @@ Decidido:
 - **Juguetes contra juguetes**: los defensores son los juguetes de un niño y los enemigos, los de otro. (Sustituye a la idea anterior de bichos contra azúcar.)
 - **Lo que se defiende son chuches.**
 - Estética **sencilla**.
+- **Título provisional: *Toys vs Toys*.**
+- **Prototipo**: **pixel art sencillo con casillas de 32×32**, con un color por bando (castillo en azul y piedra; militar en verde caqui; los monstruos, con un tono propio en los dos bandos) para distinguirlos a simple vista.
+- **Sonido del prototipo**: solo efectos básicos, sin música.
 
 - **Bando del jugador (defensor): castillo.**
 - **Bando rival (atacante): militar.**
@@ -15,12 +18,11 @@ Decidido:
 - Descartado: un ejército enemigo distinto en cada mundo.
 - Descartado: dividir los bandos en juguetes clásicos contra modernos (a pilas), porque **los dos bandos usan pilas**.
 
-## Por decidir
+## Para después del prototipo
 
-- Título definitivo.
+- Título definitivo (después del prototipo).
 - Cómo encajan en la temática del jugador los juguetes de cuerda, las piezas de construcción y los soldaditos.
-- Cómo se distinguen a simple vista los dos bandos (estilo, color, forma de moverse).
 - Quiénes son los dos niños y dónde ocurre (el cuarto, la casa…).
 - Dónde están las chuches.
-- Estilo visual concreto (pixel art, vectorial, resolución de los sprites, paleta).
-- Música y efectos de sonido.
+- Estilo visual y paleta definitivos (después del prototipo).
+- Música y efectos definitivos (después del prototipo).

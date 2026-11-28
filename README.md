@@ -32,11 +32,12 @@ A partir de **lista para prototipo**, cada idea sigue el [plan de desarrollo](pl
 | Idea | Plataforma candidata | Origen |
 |------|----------------------|--------|
 | [Drakulin + Caperucita](drakulin/diseno.md) (cuentos clásicos) | Playdate | Port de *Drakulin* (Symbian) fusionado con [Caperucita](caperucita/diseno.md) (prototipo para Playdate, 2023) |
-| [Tower defense](tower-defense/diseno.md) | Godot | Idea nueva, al estilo de *Plantas contra zombis* |
 
 ## Lista para prototipo
 
-Ninguna todavía.
+| Idea | Plataforma candidata | Origen |
+|------|----------------------|--------|
+| [Toys vs Toys](tower-defense/diseno.md) (tower defense) | Godot (PC y Android) | Idea nueva, al estilo de *Plantas contra zombis* |
 
 ## Movidas
 

@@ -1,8 +1,8 @@
-# Tower defense (título provisional)
+# Toys vs Toys (título provisional)
 
 | Ficha | |
 |-------|---|
-| Estado | definiendo |
+| Estado | lista para prototipo |
 | Plataforma candidata | Godot |
 | Origen | Idea nueva: tower defense al estilo de *Plantas contra zombis* |
 | Año | 2026 |
@@ -21,7 +21,7 @@ La implementación se hará en el PC, así que antes hay que definirlo **todo**.
 | 2 | Defensas y enemigos (se equilibran juntos) | [defensas.md](defensas.md), [enemigos.md](enemigos.md) | **cerrado para el prototipo** (el resto del juego, abierto) |
 | 3 | Riesgo y recompensa: cebo y maduración | [mecanicas.md](mecanicas.md) | **cerrado para el prototipo** (cebo y demás, fuera; solo madura el caballero) |
 | 4 | Niveles y oleadas | [niveles.md](niveles.md) | **cerrado para el prototipo** (el resto del juego, abierto) |
-| 5 | Ambientación (puede adelantarse: casi no condiciona las reglas) | [ambientacion.md](ambientacion.md) | abierto |
+| 5 | Ambientación (puede adelantarse: casi no condiciona las reglas) | [ambientacion.md](ambientacion.md) | **cerrado para el prototipo** |
 | 6 | Interfaz | [interfaz.md](interfaz.md) | **cerrado para el prototipo** |
 | 6 | Técnico | [tecnico.md](tecnico.md) | **cerrado para el prototipo** |
 
