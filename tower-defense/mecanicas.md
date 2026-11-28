@@ -13,13 +13,12 @@ Decidido:
 - **La forma del recorrido es mixta y cambia según el nivel**: unos niveles tienen carriles rectos, otros son laberínticos y alguno puede modificarse durante la partida.
 - **Por dónde entran los enemigos y dónde están las chuches depende de cada nivel.**
 - **Una sola defensa por casilla.**
-- **Casillas especiales**: hay casillas donde no se puede construir y obstáculos fijos. Algunos obstáculos se pueden destruir.
+- **Casillas especiales**: hay casillas donde no se puede construir y obstáculos fijos. Algunos obstáculos se pueden destruir; **solo los destruyen los enemigos**.
+- **La cuadrícula tiene el mismo tamaño en todo el juego**: cada nivel usa todas sus casillas o solo una parte. Así el arte y la interfaz no cambian entre niveles.
 
 Por decidir:
 
-- Número de carriles y de casillas en los niveles de carriles; tamaño de la cuadrícula en los laberínticos.
-- Si el tamaño del tablero cambia entre niveles.
-- Quién puede destruir los obstáculos destructibles (enemigos, jugador o ambos).
+- Tamaño de la cuadrícula (filas y columnas).
 
 ### Cambios de recorrido
 
@@ -64,13 +63,12 @@ Por decidir:
 
 Decidido:
 
-- **Se puede pausar en cualquier momento** para hacer gestiones (colocar, retirar, revisar).
+- **Se puede pausar en cualquier momento**, y en pausa se puede hacer **todo**: colocar, retirar y consultar fichas.
 - **Las oleadas se llaman a mano**: la siguiente oleada no empieza hasta que el jugador la lanza.
 - **El goteo de recurso solo corre durante las oleadas**: esperar sin lanzar la siguiente oleada no da recurso.
 
 Por decidir:
 
-- Qué gestiones se pueden hacer con el juego en pausa (¿todas, o solo algunas?).
 - Un **modo automático** de oleadas, para más adelante.
 
 ### Victoria y derrota
@@ -81,13 +79,13 @@ Decidido:
 - **Los enemigos roban chuches y se pueden recuperar**: un enemigo que llega a las chuches coge una parte y huye; si se le derrota durante la huida, las chuches se recuperan.
 - **Se gana** al superar la última oleada del nivel.
 - **Se pierde** si se quedan sin chuches.
-- **No hay estrellas** (demasiado de juego de móvil). De momento **se guardan los resultados** de cada nivel.
+- **Un solo montón de chuches por nivel**, que se ve encoger a medida que roban.
+- **El que roba huye por donde vino**, pasando otra vez entre las defensas; si llega a la entrada, esas chuches se pierden.
+- **No hay estrellas** (demasiado de juego de móvil). De momento **se guardan los resultados** de cada nivel: las **chuches que quedan** y las **oleadas superadas**.
 
 Por decidir:
 
-- Si las chuches son un solo montón o hay varios (propuesta: un montón único).
-- Cuántas chuches coge cada enemigo y por dónde huye.
-- Qué resultados se guardan (chuches que quedan, tiempo, defensas usadas…) y para qué sirven.
+- Cuántas chuches coge cada enemigo (bloque 2).
 
 ## Bloque 3: riesgo y recompensa
 
