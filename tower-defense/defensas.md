@@ -25,7 +25,7 @@ Por decidir:
 
 - Papeles (propuesta): **caballero**, cuerpo a cuerpo y aguanta golpes; **arquero**, disparo de lejos y frágil; **momia**, atrapa o ralentiza con sus vendas.
 - Si el arquero y la momia maduran, y cómo (propuesta: el arquero gana alcance o flechas por oleada aguantada).
-- Cuál es la torre única (propuesta anterior: un dragón a pilas).
+- Cuál es la torre única. Descartado: el dragón a pilas (demasiado para el prototipo).
 
 ## Torres únicas de jefe
 
