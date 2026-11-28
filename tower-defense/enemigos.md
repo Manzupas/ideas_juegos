@@ -13,12 +13,20 @@ Decidido:
 - **Conjunto base: 3 enemigos y 1 jefe.** Es lo primero que se define e implementa.
 - **Juego completo: unos 20 enemigos** (número aproximado), más variados. Se irán definiendo según lo que pida el juego.
 
-## Conjunto base (propuesta; el jefe a pilas está decidido)
+## Conjunto base (prototipo)
 
-- **Básico**: vida y velocidad normales; la referencia para equilibrar.
-- **Ladrón rápido**: poca vida, va directo a las chuches y huye deprisa. Pone a prueba el robo y la recuperación.
-- **Golpeador**: lento y resistente, pega fuerte a las defensas. Pone a prueba la fragilidad de los de cuerda y el muro.
-- **Jefe**: grande y lento, roba muchas chuches de golpe y pega fuerte. **Va a pilas** (ver abajo).
+Decidido:
+
+- **Soldado de plástico** (militar).
+- **Camión de transporte** (militar).
+- **Blandiblú** (monstruo, familia compartida).
+- **El jefe va a pilas** y aparece dos veces en el nivel del prototipo.
+- Sustituye a la propuesta anterior (básico, ladrón rápido y golpeador).
+
+Por decidir:
+
+- Papel de cada uno (propuestas del catálogo: el soldado, enemigo básico; el camión suelta soldados al destruirlo; el blandiblú se divide al golpearlo).
+- Cuál es el jefe (propuesta anterior: un tanque grande con pilas D).
 
 ## Jefes a pilas
 

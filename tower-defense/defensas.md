@@ -11,9 +11,20 @@ Decidido:
 - **Conjunto base: 3 defensas.** Es lo primero que se define e implementa.
 - **Juego completo: unas 10 defensas** (número aproximado), más variadas. Se irán definiendo según lo que pida el juego.
 
-## Conjunto base (propuesta)
+## Conjunto base (prototipo)
 
-Las tres que maduran: **juguete de cuerda** (atacante frágil), **piezas de construcción** (muro) y **soldadito** (equilibrada), más **la torre única del jefe base** (decidido). El cebo entraría en la siguiente tanda.
+Decidido:
+
+- **Caballero con rangos** (castillo): sube de rango por cada oleada que sobrevive y lo pierde si lo destruyen. Sustituye a los soldaditos, que ahora son del bando militar.
+- **Arquero** (castillo).
+- **Momia** (monstruo, familia compartida).
+- **La torre única del jefe** (decidido antes; falta elegir cuál).
+- Sustituye a la propuesta anterior (juguete de cuerda, piezas de construcción y soldadito). Los de cuerda y las piezas de construcción quedan para después del prototipo; el cebo, también.
+
+Por decidir:
+
+- Papel de cada una y si el arquero y la momia maduran (y cómo).
+- Cuál es la torre única (propuesta anterior: un dragón a pilas).
 
 ## Torres únicas de jefe
 
