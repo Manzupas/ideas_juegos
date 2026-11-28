@@ -23,7 +23,8 @@ Decidido:
 
 Por decidir:
 
-- Papel de cada una y si el arquero y la momia maduran (y cómo).
+- Papeles (propuesta): **caballero**, cuerpo a cuerpo y aguanta golpes; **arquero**, disparo de lejos y frágil; **momia**, atrapa o ralentiza con sus vendas.
+- Si el arquero y la momia maduran, y cómo (propuesta: el arquero gana alcance o flechas por oleada aguantada).
 - Cuál es la torre única (propuesta anterior: un dragón a pilas).
 
 ## Torres únicas de jefe

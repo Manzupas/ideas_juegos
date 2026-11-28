@@ -18,14 +18,15 @@ Decidido:
 Decidido:
 
 - **Soldado de plástico** (militar).
-- **Camión de transporte** (militar).
+- **Soldado con escudo** (militar): duro. Sustituye al camión de transporte, que queda para después del prototipo.
 - **Blandiblú** (monstruo, familia compartida).
 - **El jefe va a pilas** y aparece dos veces en el nivel del prototipo.
 - Sustituye a la propuesta anterior (básico, ladrón rápido y golpeador).
 
 Por decidir:
 
-- Papel de cada uno (propuestas del catálogo: el soldado, enemigo básico; el camión suelta soldados al destruirlo; el blandiblú se divide al golpearlo).
+- Papeles (propuesta): el **soldado de plástico** es el enemigo básico; el **soldado con escudo** es muy resistente de frente (las flechas le hacen poco) y hay que pararlo cuerpo a cuerpo o atraparlo; el **blandiblú** se divide al golpearlo.
+- Idea de diseño (propuesta): cada defensa del prototipo es la mejor contra un enemigo: arquero contra soldado, caballero contra soldado con escudo, momia contra blandiblú (lo atrapa sin golpearlo, así no se divide).
 - Cuál es el jefe (propuesta anterior: un tanque grande con pilas D).
 
 ## Jefes a pilas
