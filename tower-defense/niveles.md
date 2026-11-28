@@ -16,12 +16,9 @@ Propuesta:
 
 Decidido:
 
-- **El prototipo tiene un solo nivel, con dos jefes.**
-
-Por decidir:
-
-- Si el primer jefe aparece a mitad del nivel y su torre única se puede usar en lo que queda de nivel, hasta el segundo jefe.
-- Si los dos jefes son distintos (con distinto tipo de pila) o el mismo.
+- **El prototipo tiene un solo nivel, con dos apariciones de jefe.**
+- **Es el mismo jefe las dos veces** (un jefe puede aparecer varias veces).
+- Flujo propuesto: el jefe aparece a mitad del nivel; al derrotarlo se desbloquea su torre única, que se usa en lo que queda de nivel; el jefe vuelve a aparecer al final.
 
 ## Por decidir
 
