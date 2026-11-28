@@ -15,7 +15,7 @@ Decidido:
 ## Por decidir
 
 - Título definitivo.
-- Qué dos temáticas son (candidatas propuestas: caballeros contra piratas, soldaditos contra robots, granja contra dinosaurios).
+- Qué dos temáticas son. **Preseleccionadas por el usuario: castillo, militar y monstruos** (salen del catálogo [juguetes.md](juguetes.md)); falta elegir dos y cuál es de cada bando.
 - Cómo encajan en la temática del jugador los juguetes de cuerda, las piezas de construcción y los soldaditos.
 - Cómo se distinguen a simple vista los dos bandos (estilo, color, forma de moverse).
 - Quiénes son los dos niños y dónde ocurre (el cuarto, la casa…).
