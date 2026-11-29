@@ -25,6 +25,17 @@ La implementación se hará en el PC, así que antes hay que definirlo **todo**.
 | 6 | Interfaz | [interfaz.md](interfaz.md) | **cerrado para el prototipo** |
 | 6 | Técnico | [tecnico.md](tecnico.md) | **cerrado para el prototipo** |
 
+### Juego completo (después del prototipo)
+
+Con el prototipo definido, se sigue definiendo el resto del juego en este orden:
+
+1. **Estructura de la campaña**: mundos, niveles, jefes y progresión ([niveles.md](niveles.md)).
+2. **Plantel completo**: unas 10 defensas, unos 20 enemigos, los 6 jefes con sus torres únicas y los tipos de pila ([defensas.md](defensas.md), [enemigos.md](enemigos.md)).
+3. **Riesgo y recompensa**: el cebo, la maduración de los demás juguetes y el resto de ideas ([mecanicas.md](mecanicas.md)).
+4. **Modos extra y guardado**: modo procedural, modo automático de oleadas y qué se guarda ([niveles.md](niveles.md)).
+5. **Ambientación final**: los dos niños, dónde ocurre, título, arte y música ([ambientacion.md](ambientacion.md)).
+6. **Interfaz y técnico completos**: selección de nivel, opciones, idiomas ([interfaz.md](interfaz.md), [tecnico.md](tecnico.md)).
+
 Material de apoyo: [juguetes.md](juguetes.md), catálogo de juguetes clásicos de los 70, 80 y 90 para elegir temáticas y juguetes.
 
 Reglas:
