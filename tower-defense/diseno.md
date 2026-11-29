@@ -29,7 +29,7 @@ La implementación se hará en el PC, así que antes hay que definirlo **todo**.
 
 Con el prototipo definido, se sigue definiendo el resto del juego en este orden:
 
-1. **Estructura de la campaña**: mundos, niveles, jefes y progresión ([niveles.md](niveles.md)).
+1. **El primer mundo** ([niveles.md](niveles.md)). El tamaño total de la campaña (cuántos mundos y niveles) se decide después; se descartó de momento una propuesta de 6 mundos de 5 niveles.
 2. **Plantel completo**: unas 10 defensas, unos 20 enemigos, los 6 jefes con sus torres únicas y los tipos de pila ([defensas.md](defensas.md), [enemigos.md](enemigos.md)).
 3. **Riesgo y recompensa**: el cebo, la maduración de los demás juguetes y el resto de ideas ([mecanicas.md](mecanicas.md)).
 4. **Modos extra y guardado**: modo procedural, modo automático de oleadas y qué se guarda ([niveles.md](niveles.md)).

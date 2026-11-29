@@ -20,6 +20,13 @@ Decidido:
 - **Es el mismo jefe las dos veces** (un jefe puede aparecer varias veces).
 - Flujo propuesto: el jefe aparece a mitad del nivel; al derrotarlo se desbloquea su torre única, que se usa en lo que queda de nivel; el jefe vuelve a aparecer al final.
 
+## Campaña
+
+Decidido:
+
+- **Se define primero el primer mundo**; el tamaño total de la campaña (cuántos mundos y cuántos niveles) se decide después, cuando se vea cómo funciona.
+- Descartada de momento: una campaña de 6 mundos de 5 niveles, un mundo por jefe y tipo de pila.
+
 ## Por decidir
 
 - Estructura: cuántos niveles, si hay mundos o zonas.
