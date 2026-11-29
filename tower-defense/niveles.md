@@ -27,6 +27,26 @@ Decidido:
 - **Se define primero el primer mundo**; el tamaño total de la campaña (cuántos mundos y cuántos niveles) se decide después, cuando se vea cómo funciona.
 - Descartada de momento: una campaña de 6 mundos de 5 niveles, un mundo por jefe y tipo de pila.
 
+## Mundo 1
+
+Decidido:
+
+- **El mundo 1 reparte el contenido del prototipo en varios niveles** y presenta los juguetes de uno en uno, como un tutorial que no lo parece. El nivel del prototipo es una versión condensada de este mundo.
+- **En el mundo 1 el recorrido es siempre fijo** (los cambios de recorrido llegan más tarde).
+
+| Nivel | Defensas disponibles | Enemigos | Qué se aprende |
+|---|---|---|---|
+| 1 | Arquero | Soldado | Colocar defensas y lanzar oleadas |
+| 2 | + Caballero | + Soldado con escudo | Bloquear el camino; los rangos del caballero |
+| 3 | + Momia | + Blandiblú | Que no todo se resuelve a golpes |
+| 4 | Todas | Todos | Combinarlo todo, más difícil, sin novedades |
+| 5 | Todas | Todos + **jefe** (tanque pequeño, pilas AA) | El jefe; al derrotarlo se consigue la **linterna** para el mundo 2 |
+
+Por decidir:
+
+- Recorrido de cada nivel.
+- Oleadas de cada nivel.
+
 ## Por decidir
 
 - Estructura: cuántos niveles, si hay mundos o zonas.
