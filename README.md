@@ -33,12 +33,6 @@ A partir de **lista para prototipo**, cada idea sigue el [plan de desarrollo](pl
 |------|----------------------|--------|
 | [Drakulin + Caperucita](drakulin/diseno.md) (cuentos clásicos) | Playdate | Port de *Drakulin* (Symbian) fusionado con [Caperucita](caperucita/diseno.md) (prototipo para Playdate, 2023) |
 
-## Lista para prototipo
-
-| Idea | Plataforma candidata | Origen |
-|------|----------------------|--------|
-| [Toys vs Toys](tower-defense/diseno.md) (tower defense) | Godot (PC y Android) | Idea nueva, al estilo de *Plantas contra zombis* |
-
 ## Movidas
 
 | Idea | Plataforma | Dónde |
@@ -48,4 +42,5 @@ A partir de **lista para prototipo**, cada idea sigue el [plan de desarrollo](pl
 | [Top Hat](puzle-hatsworth/diseno.md) (antes Puzle Hatsworth) | Game Boy | [gameboy/juegos/top-hat](https://github.com/Manzupas/gameboy/tree/main/juegos/top-hat) |
 | [Buscaminas](buscaminas/diseno.md) | Game Boy | [gameboy/juegos/buscaminas](https://github.com/Manzupas/gameboy/tree/main/juegos/buscaminas) |
 | [Atasco](atasco/diseno.md) | Game Boy | [gameboy/juegos/atasco](https://github.com/Manzupas/gameboy/tree/main/juegos/atasco) |
+| [Toys vs Toys](tower-defense/diseno.md) (tower defense) | Godot (PC y Android) | [tower-defense](https://github.com/Manzupas/tower-defense) (repo privado; el diseño también está allí) |
 | [Murdoku del purgatorio](murdoku-purgatorio/diseno.md) (¿*Office Work*?) | Godot (PC) | [murdokus](https://github.com/Manzupas/murdokus) (el diseño sigue aquí; **en pausa** desde el 25/11/2026) |
