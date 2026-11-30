@@ -3,7 +3,7 @@
 | Ficha | |
 |-------|---|
 | Estado | lista para prototipo |
-| Plataforma candidata | Godot |
+| Plataforma candidata | Godot (PC y Android) |
 | Origen | Idea nueva: tower defense al estilo de *Plantas contra zombis* |
 | Año | 2026 |
 
@@ -47,6 +47,6 @@ Reglas:
 
 ## Decidido (general)
 
-- **Plataforma: Godot.** El proyecto tiene su repo privado, `Manzupas/tower-defense`, con la ficha de seguimiento del plan de desarrollo (Plan A, fase 1 sin empezar). El diseño sigue aquí.
+- **Plataforma: Godot, para PC y Android** (detalle en [tecnico.md](tecnico.md)). El proyecto tiene su repo privado, [`Manzupas/tower-defense`](https://github.com/Manzupas/tower-defense), con la ficha de seguimiento del plan de desarrollo (`PLAN.md`: Plan A, fase 1 «Pregunta y límites» en curso). El diseño sigue aquí.
 - El juego se basa en **mecánicas de riesgo y recompensa**, y el usuario quiere **mecánicas propias**.
 - **Los niveles no son puzles**: no hay una solución concreta que encontrar.
