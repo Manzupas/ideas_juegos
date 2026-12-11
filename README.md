@@ -26,6 +26,7 @@ A partir de **lista para prototipo**, cada idea sigue el [plan de desarrollo](pl
 | [Ciudad subterránea](ciudad-subterranea/diseno.md) | Por decidir | Idea nueva |
 | [Aprendiz de herrero](aprendiz-de-herrero/diseno.md) | Por decidir | Idea antigua (más de 10 años) |
 | [Minería de asteroides](mineria-de-asteroides/diseno.md) | Godot (PC) | Idea nueva |
+| [Juego de estrategia](estrategia/diseno.md) | Por decidir | Idea nueva, al estilo de *Caesar III* o *Age of Empires* |
 
 ## Definiendo
 
