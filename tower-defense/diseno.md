@@ -1,4 +1,4 @@
-# Toys vs Toys (título provisional)
+# Candy Siege (antes Toys vs Toys)
 
 | Ficha | |
 |-------|---|
