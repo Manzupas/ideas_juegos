@@ -27,6 +27,7 @@ A partir de **lista para prototipo**, cada idea sigue el [plan de desarrollo](pl
 | [Aprendiz de herrero](aprendiz-de-herrero/diseno.md) | Por decidir | Idea antigua (más de 10 años) |
 | [Minería de asteroides](mineria-de-asteroides/diseno.md) | Godot (PC) | Idea nueva |
 | [Juego de estrategia](estrategia/diseno.md) | Por decidir | Idea nueva, al estilo de *Caesar III* o *Age of Empires* |
+| [Juego de movimiento 2D](movimiento-2d/diseno.md) | Por decidir | Idea nueva, inspirada en *Mirror's Edge* y *Dustforce* |
 
 ## Definiendo
 
